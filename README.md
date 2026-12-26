@@ -1,50 +1,43 @@
-<h1 align="center">Chau Quoc An</h1>
+![Mobile interface concepts showing a calendar and a route map on two phones](./assets/mobile-cover.webp)
 
-<p align="center"><strong>Flutter Developer · iOS &amp; Android</strong></p>
+# Chau Quoc An
 
-<p align="center">
-  <a href="#selected-work">Experience</a> ·
-  <a href="#mobile-stack">Mobile stack</a> ·
-  <a href="#code-samples">Code samples</a>
-</p>
+**Flutter Developer · iOS & Android**
 
-## About me
+I'm An. I build mobile apps for people booking lessons, coordinating trips, and running day-to-day operations. Since 2022, I've built Flutter apps from scratch and taken ownership of existing ones. My work covers building user flows, integrating APIs and native features, and getting updates through testing and into the app stores.
 
-I'm An. I build mobile apps that help people book lessons, plan trips, and run day-to-day operations. Since 2022, I've shipped new Flutter apps and helped teams improve existing ones. I work across the release cycle, from shaping user flows and integrating APIs to testing on devices and publishing to the App Store and Google Play.
+[Selected work](#selected-work) · [Mobile engineering](#mobile-engineering) · [Code samples](#code-samples)
 
 ## Selected work
 
-### Transportation and sales operations
+### Driver and passenger apps
 
-Built and released mobile apps for drivers and passengers and delivered an initial sales operations MVP. Worked with stakeholders on requirements, API integration, testing, and store releases.
+Built and released two Flutter apps for drivers and passengers, and delivered an initial mobile MVP for sales teams. Worked with stakeholders to clarify requirements and take features through integration, testing, and release.
 
-### Online education
+### Apps for learners and teachers
 
-Built a learner app and took over development of its companion teacher app. Delivered lesson scheduling, attendance tracking, and in-app video calls. Set up automated builds and releases.
+Built a learner app and maintained its companion teacher app. Implemented lesson scheduling, attendance tracking, and in-app video calls through a native SDK. Set up CI/CD for app builds and delivery.
 
-### Travel and study-abroad advising
+### Extending an existing travel app
 
-Took over an existing Flutter app, refactored its UI, and adapted user flows as product requirements evolved.
+Took over a Flutter app for travel and study-abroad advising. Refactored the UI and updated existing user flows as product requirements changed.
 
-### Restaurant operations
+### Supporting restaurant operations
 
-Built a Flutter app for staff permissions, inventory, orders, and revenue reporting.
+Built a Flutter app covering staff permissions, stock, orders, and revenue reporting.
 
-## Mobile stack
+## Mobile engineering
 
-| Area | Tools and experience |
-| --- | --- |
-| **Flutter** | Dart, BLoC/Cubit, Provider, Riverpod, GoRouter, Clean Architecture |
-| **iOS** | Swift, cross-app sign-in with App Groups, Xcode, App Store releases |
-| **Android** | Android Studio, Google Play releases, Java and Room in native Android coursework |
-| **App integrations** | REST with Dio/Retrofit and Chopper, platform channels, Jitsi, Firebase Cloud Messaging |
-| **Quality and delivery** | Functional testing, Crashlytics, automated builds and releases with GitHub Actions and Jenkins |
+- **Flutter** · Dart, Clean Architecture, BLoC/Cubit, Provider, Riverpod, GoRouter
+- **iOS** · Swift, App Groups for cross-app sign-in, Xcode, App Store releases
+- **Android** · Android Studio, Google Play releases, Java and Room in native Android coursework
+- **Integrations** · REST APIs, Dio/Retrofit, Chopper, platform channels, Jitsi, Firebase Cloud Messaging
+- **Quality and delivery** · Functional testing, Crashlytics, GitHub Actions, Jenkins
 
 ## Code samples
 
-- Flutter state management exercises for a counter, timer, and paginated list. [BLoC and Cubit practice](https://github.com/chauquocan/LearnFlutterBloc)
-- A native Android app that uses Java and Room for local storage. [Android Room sample](https://github.com/chauquocan/AndroidMobile_RoomDatabaseCustom)
+| [Flutter BLoC and Cubit](https://github.com/chauquocan/LearnFlutterBloc) | [Android and Room](https://github.com/chauquocan/AndroidMobile_RoomDatabaseCustom) |
+| --- | --- |
+| State management exercises for a counter, timer, and paginated list. | A Java Android app with local storage backed by Room. |
 
-## Education
-
-Bachelor's degree in Software Engineering, Industrial University of Ho Chi Minh City · 2022
+**Education** · Bachelor's degree in Software Engineering, Industrial University of Ho Chi Minh City, 2022
