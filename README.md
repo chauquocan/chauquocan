@@ -1,24 +1,49 @@
-# Chau Quoc An
+<h1 align="center">Chau Quoc An</h1>
 
-**Flutter Developer · iOS & Android**
+<p align="center"><strong>Flutter Developer · iOS &amp; Android</strong></p>
 
-I build mobile apps for education, transportation, and business operations. Since 2022, I've taken Flutter apps from their first build to the app stores, modernized existing codebases, and integrated native features on iOS and Android.
+<p align="center">
+  <a href="#selected-work">Experience</a> ·
+  <a href="#mobile-stack">Mobile stack</a> ·
+  <a href="#code-samples">Code samples</a>
+</p>
 
-## Mobile engineering skills
+## About me
 
-- **Flutter and Dart** with Clean Architecture, BLoC/Cubit, Provider, Riverpod, and GoRouter
-- **iOS** with Swift, cross-app sign-in using App Groups, Xcode, and App Store releases
-- **Android** with Android Studio, Google Play releases, and native Android coursework in Java and Room. [Android Room sample](https://github.com/chauquocan/AndroidMobile_RoomDatabaseCustom)
-- **Native and service integrations** with Flutter platform channels, Jitsi for in-app calling, Firebase Cloud Messaging for push notifications, and Crashlytics for crash reporting
-- **API integration** with REST, Dio/Retrofit, and Chopper
-- **Testing and CI/CD** with functional testing and automated app builds and releases using GitHub Actions and Jenkins
+I'm An. I build mobile apps that help people book lessons, plan trips, and run day-to-day operations. Since 2022, I've shipped new Flutter apps and helped teams improve existing ones. I work across the release cycle, from shaping user flows and integrating APIs to testing on devices and publishing to the App Store and Google Play.
 
 ## Selected work
 
-- **Transportation and sales operations.** Built and released mobile apps for drivers and passengers and delivered an initial sales operations MVP. Worked with stakeholders on requirements, API integration, testing, and store releases.
-- **Online education.** Built a learner app and took over development of a companion teacher app. Delivered lesson scheduling, attendance tracking, and in-app video calls, and set up automated builds and releases.
-- **Travel and study-abroad advising.** Took over an existing Flutter app, refactored the UI, and adapted user flows as product requirements evolved.
-- **Restaurant operations.** Built a Flutter app covering staff permissions, inventory, orders, and revenue reporting.
+### Transportation and sales operations
+
+Built and released mobile apps for drivers and passengers and delivered an initial sales operations MVP. Worked with stakeholders on requirements, API integration, testing, and store releases.
+
+### Online education
+
+Built a learner app and took over development of its companion teacher app. Delivered lesson scheduling, attendance tracking, and in-app video calls. Set up automated builds and releases.
+
+### Travel and study-abroad advising
+
+Took over an existing Flutter app, refactored its UI, and adapted user flows as product requirements evolved.
+
+### Restaurant operations
+
+Built a Flutter app for staff permissions, inventory, orders, and revenue reporting.
+
+## Mobile stack
+
+| Area | Tools and experience |
+| --- | --- |
+| **Flutter** | Dart, BLoC/Cubit, Provider, Riverpod, GoRouter, Clean Architecture |
+| **iOS** | Swift, cross-app sign-in with App Groups, Xcode, App Store releases |
+| **Android** | Android Studio, Google Play releases, Java and Room in native Android coursework |
+| **App integrations** | REST with Dio/Retrofit and Chopper, platform channels, Jitsi, Firebase Cloud Messaging |
+| **Quality and delivery** | Functional testing, Crashlytics, automated builds and releases with GitHub Actions and Jenkins |
+
+## Code samples
+
+- Flutter state management exercises for a counter, timer, and paginated list. [BLoC and Cubit practice](https://github.com/chauquocan/LearnFlutterBloc)
+- A native Android app that uses Java and Room for local storage. [Android Room sample](https://github.com/chauquocan/AndroidMobile_RoomDatabaseCustom)
 
 ## Education
 
